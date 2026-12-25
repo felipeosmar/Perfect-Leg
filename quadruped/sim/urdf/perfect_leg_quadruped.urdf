@@ -1,0 +1,165 @@
+<?xml version="1.0"?>
+<robot name="perfect_leg_quadruped">
+  <link name="body">
+    <inertial><mass value="0.28"/>
+      <inertia ixx="0.0006" ixy="0" ixz="0" iyy="0.0012" iyz="0" izz="0.0016"/></inertial>
+    <visual><geometry><box size="0.19 0.116 0.048"/></geometry></visual>
+    <collision><geometry><box size="0.19 0.116 0.048"/></geometry></collision>
+  </link>
+  <link name="FL_roll">
+    <inertial><origin xyz="0 0 -0.015"/><mass value="0.04"/>
+      <inertia ixx="0.000003" ixy="0" ixz="0" iyy="0.000003" iyz="0" izz="0.000005"/></inertial>
+    <visual><origin xyz="0 0 -0.015"/><geometry>
+      <cylinder radius="0.016" length="0.03"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.015"/><geometry>
+      <cylinder radius="0.016" length="0.03"/></geometry></collision>
+  </link>
+  <link name="FL_thigh">
+    <inertial><origin xyz="0 0 -0.0419"/><mass value="0.06"/>
+      <inertia ixx="0.000035" ixy="0" ixz="0" iyy="0.000035" iyz="0" izz="0.000005"/></inertial>
+    <visual><origin xyz="0 0 -0.0419"/><geometry>
+      <cylinder radius="0.013" length="0.0838"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.0419"/><geometry>
+      <cylinder radius="0.013" length="0.0838"/></geometry></collision>
+  </link>
+  <link name="FL_shin">
+    <inertial><origin xyz="0 0 -0.0625"/><mass value="0.05399999999999999"/>
+      <inertia ixx="0.000070" ixy="0" ixz="0" iyy="0.000070" iyz="0" izz="0.000002"/></inertial>
+    <visual><origin xyz="0 0 -0.0625"/><geometry>
+      <cylinder radius="0.008" length="0.125"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.0625"/><geometry>
+      <cylinder radius="0.008" length="0.125"/></geometry></collision>
+  </link>
+  <link name="FR_roll">
+    <inertial><origin xyz="0 0 -0.015"/><mass value="0.04"/>
+      <inertia ixx="0.000003" ixy="0" ixz="0" iyy="0.000003" iyz="0" izz="0.000005"/></inertial>
+    <visual><origin xyz="0 0 -0.015"/><geometry>
+      <cylinder radius="0.016" length="0.03"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.015"/><geometry>
+      <cylinder radius="0.016" length="0.03"/></geometry></collision>
+  </link>
+  <link name="FR_thigh">
+    <inertial><origin xyz="0 0 -0.0419"/><mass value="0.06"/>
+      <inertia ixx="0.000035" ixy="0" ixz="0" iyy="0.000035" iyz="0" izz="0.000005"/></inertial>
+    <visual><origin xyz="0 0 -0.0419"/><geometry>
+      <cylinder radius="0.013" length="0.0838"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.0419"/><geometry>
+      <cylinder radius="0.013" length="0.0838"/></geometry></collision>
+  </link>
+  <link name="FR_shin">
+    <inertial><origin xyz="0 0 -0.0625"/><mass value="0.05399999999999999"/>
+      <inertia ixx="0.000070" ixy="0" ixz="0" iyy="0.000070" iyz="0" izz="0.000002"/></inertial>
+    <visual><origin xyz="0 0 -0.0625"/><geometry>
+      <cylinder radius="0.008" length="0.125"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.0625"/><geometry>
+      <cylinder radius="0.008" length="0.125"/></geometry></collision>
+  </link>
+  <link name="RL_roll">
+    <inertial><origin xyz="0 0 -0.015"/><mass value="0.04"/>
+      <inertia ixx="0.000003" ixy="0" ixz="0" iyy="0.000003" iyz="0" izz="0.000005"/></inertial>
+    <visual><origin xyz="0 0 -0.015"/><geometry>
+      <cylinder radius="0.016" length="0.03"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.015"/><geometry>
+      <cylinder radius="0.016" length="0.03"/></geometry></collision>
+  </link>
+  <link name="RL_thigh">
+    <inertial><origin xyz="0 0 -0.0419"/><mass value="0.06"/>
+      <inertia ixx="0.000035" ixy="0" ixz="0" iyy="0.000035" iyz="0" izz="0.000005"/></inertial>
+    <visual><origin xyz="0 0 -0.0419"/><geometry>
+      <cylinder radius="0.013" length="0.0838"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.0419"/><geometry>
+      <cylinder radius="0.013" length="0.0838"/></geometry></collision>
+  </link>
+  <link name="RL_shin">
+    <inertial><origin xyz="0 0 -0.0625"/><mass value="0.05399999999999999"/>
+      <inertia ixx="0.000070" ixy="0" ixz="0" iyy="0.000070" iyz="0" izz="0.000002"/></inertial>
+    <visual><origin xyz="0 0 -0.0625"/><geometry>
+      <cylinder radius="0.008" length="0.125"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.0625"/><geometry>
+      <cylinder radius="0.008" length="0.125"/></geometry></collision>
+  </link>
+  <link name="RR_roll">
+    <inertial><origin xyz="0 0 -0.015"/><mass value="0.04"/>
+      <inertia ixx="0.000003" ixy="0" ixz="0" iyy="0.000003" iyz="0" izz="0.000005"/></inertial>
+    <visual><origin xyz="0 0 -0.015"/><geometry>
+      <cylinder radius="0.016" length="0.03"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.015"/><geometry>
+      <cylinder radius="0.016" length="0.03"/></geometry></collision>
+  </link>
+  <link name="RR_thigh">
+    <inertial><origin xyz="0 0 -0.0419"/><mass value="0.06"/>
+      <inertia ixx="0.000035" ixy="0" ixz="0" iyy="0.000035" iyz="0" izz="0.000005"/></inertial>
+    <visual><origin xyz="0 0 -0.0419"/><geometry>
+      <cylinder radius="0.013" length="0.0838"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.0419"/><geometry>
+      <cylinder radius="0.013" length="0.0838"/></geometry></collision>
+  </link>
+  <link name="RR_shin">
+    <inertial><origin xyz="0 0 -0.0625"/><mass value="0.05399999999999999"/>
+      <inertia ixx="0.000070" ixy="0" ixz="0" iyy="0.000070" iyz="0" izz="0.000002"/></inertial>
+    <visual><origin xyz="0 0 -0.0625"/><geometry>
+      <cylinder radius="0.008" length="0.125"/></geometry></visual>
+    <collision><origin xyz="0 0 -0.0625"/><geometry>
+      <cylinder radius="0.008" length="0.125"/></geometry></collision>
+  </link>
+  <joint name="FL_roll" type="revolute">
+    <parent link="body"/><child link="FL_roll"/><origin xyz="0.07 0.058 0"/>
+    <axis xyz="1 0 0"/><limit lower="-0.9" upper="0.9" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+  <joint name="FL_pitch" type="revolute">
+    <parent link="FL_roll"/><child link="FL_thigh"/><origin xyz="0 0.02 0"/>
+    <axis xyz="0 1 0"/><limit lower="-1.9" upper="1.9" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+  <joint name="FL_knee" type="revolute">
+    <parent link="FL_thigh"/><child link="FL_shin"/><origin xyz="0 0 -0.0838"/>
+    <axis xyz="0 1 0"/><limit lower="-0.2" upper="2.2" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+  <joint name="FR_roll" type="revolute">
+    <parent link="body"/><child link="FR_roll"/><origin xyz="0.07 -0.058 0"/>
+    <axis xyz="1 0 0"/><limit lower="-0.9" upper="0.9" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+  <joint name="FR_pitch" type="revolute">
+    <parent link="FR_roll"/><child link="FR_thigh"/><origin xyz="0 -0.02 0"/>
+    <axis xyz="0 1 0"/><limit lower="-1.9" upper="1.9" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+  <joint name="FR_knee" type="revolute">
+    <parent link="FR_thigh"/><child link="FR_shin"/><origin xyz="0 0 -0.0838"/>
+    <axis xyz="0 1 0"/><limit lower="-0.2" upper="2.2" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+  <joint name="RL_roll" type="revolute">
+    <parent link="body"/><child link="RL_roll"/><origin xyz="-0.07 0.058 0"/>
+    <axis xyz="1 0 0"/><limit lower="-0.9" upper="0.9" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+  <joint name="RL_pitch" type="revolute">
+    <parent link="RL_roll"/><child link="RL_thigh"/><origin xyz="0 0.02 0"/>
+    <axis xyz="0 1 0"/><limit lower="-1.9" upper="1.9" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+  <joint name="RL_knee" type="revolute">
+    <parent link="RL_thigh"/><child link="RL_shin"/><origin xyz="0 0 -0.0838"/>
+    <axis xyz="0 1 0"/><limit lower="-0.2" upper="2.2" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+  <joint name="RR_roll" type="revolute">
+    <parent link="body"/><child link="RR_roll"/><origin xyz="-0.07 -0.058 0"/>
+    <axis xyz="1 0 0"/><limit lower="-0.9" upper="0.9" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+  <joint name="RR_pitch" type="revolute">
+    <parent link="RR_roll"/><child link="RR_thigh"/><origin xyz="0 -0.02 0"/>
+    <axis xyz="0 1 0"/><limit lower="-1.9" upper="1.9" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+  <joint name="RR_knee" type="revolute">
+    <parent link="RR_thigh"/><child link="RR_shin"/><origin xyz="0 0 -0.0838"/>
+    <axis xyz="0 1 0"/><limit lower="-0.2" upper="2.2" effort="0.2256" velocity="6.0"/>
+    <dynamics damping="0.02"/>
+  </joint>
+</robot>
